@@ -1,54 +1,59 @@
 Privacy Policy – Arrows - Matrix Escape
 
-Last updated: December 7, 2026
+Last updated: December 18, 2026
 
 This Privacy Policy explains how Arrows - Matrix Escape ("the App"), developed by Meyto, handles user information and data.
 
 1. Information We Collect
 
-We do not require users to create an account or provide personal information to play Arrows - Matrix Escape.
+We do not require users to create an account or provide personally identifiable information (such as your name, email address, or phone number) to play Arrows - Matrix Escape. Game progress, star balance, streaks, and preferences are stored locally on your device.
 
-However, certain third-party services integrated into the App may automatically collect information, including:
+However, third-party services integrated into the App may automatically collect certain technical and usage information, including:
 
-Device information and device identifiers.
-IP address.
-Advertising identifiers.
-Advertising interactions and usage information.
-Diagnostic and crash information.
+- Device information and device identifiers (such as device model, OS version, and app instance IDs)
+- Approximate location (derived from IP address)
+- Advertising identifiers (such as Google Advertising ID)
+- Advertising interactions and ad performance data
+- Anonymous gameplay and app usage analytics (such as levels played, attempts, hints used, and feature interactions)
+- Diagnostic, performance, and crash logs
+- Push notification tokens (only if you enable notifications)
 
-This information may be processed by third-party service providers to provide and improve their services.
+2. Third-Party Services
 
-2. Advertising and Third-Party Services
+Arrows - Matrix Escape uses the following third-party services:
 
-Arrows - Matrix Escape uses Google AdMob to display advertisements.
+- Google AdMob: Displays banner, interstitial, and rewarded advertisements, measures ad performance, prevents fraud, and serves personalized or non-personalized ads depending on your region and consent choices.
+- Google Analytics for Firebase: Helps us understand anonymous gameplay trends, balance level difficulty, and improve the App.
+- Firebase Crashlytics: Collects crash reports and diagnostic information so we can identify and fix bugs and stability issues.
+- Firebase Cloud Messaging (FCM): Delivers optional announcement or update notifications if you grant notification permission.
 
-Google AdMob may collect and process certain information from users' devices to deliver advertisements, measure advertising performance, prevent fraud, and provide personalized or non-personalized advertising, depending on applicable settings and consent requirements.
-
-For more information about how Google handles data, please visit:
-
+For more information on how Google and Firebase process data, please visit:
 https://policies.google.com/privacy
+https://firebase.google.com/support/privacy
 
-3. Data Sharing
+3. Consent and Privacy Choices (EEA, UK, and Switzerland)
 
-We do not directly sell users' personal information.
+For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, the App uses Google's User Messaging Platform (UMP) to request consent before serving ads where required by law. You can review or update your ad consent preferences at any time inside the App via Settings > Privacy.
 
-Information may be processed by third-party service providers, such as Google AdMob, in accordance with their respective privacy policies and applicable data protection laws.
+You may also reset or limit ad personalization through your device's system settings, and you can enable or disable notifications at any time in the App's Settings or your device settings.
 
-4. Children's Privacy
+4. Data Sharing
 
-Arrows - Matrix Escape is not specifically directed at children under the age of 13.
+We do not sell users' personal information. Technical, analytics, crash, and advertising data may be processed by our third-party service providers (Google AdMob and Firebase) strictly in accordance with their privacy policies and applicable data protection laws.
 
-We do not knowingly collect personal information directly from children. Third-party advertising services may process device-related information as described in this policy.
+5. Children's Privacy
 
-5. Data Security
+Arrows - Matrix Escape is not specifically directed at children under the age of 13. We do not knowingly collect personal information directly from children. If you believe a child has provided personal information, please contact us so we can address it promptly.
 
-We take reasonable measures to protect information associated with the App. However, no method of electronic storage or transmission is completely secure.
+6. Data Retention and Security
 
-6. Changes to This Privacy Policy
+Local game progress remains on your device until you clear app data or uninstall the App. Data processed by Google AdMob and Firebase is retained according to Google's standard retention policies. We rely on encrypted network transmission (HTTPS/TLS) and platform security measures to protect data in transit; however, no method of electronic transmission or storage is completely secure.
 
-We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated revision date.
+7. Changes to This Privacy Policy
 
-7. Contact Us
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last updated" date.
+
+8. Contact Us
 
 If you have any questions or concerns about this Privacy Policy, please contact us:
 
